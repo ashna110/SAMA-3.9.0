@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "SAMA",
+    "slug": "sama-performance",
+    "version": "3.9.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "sama",
+    "android": {
+      "package": "com.sama.performance",
+      "versionCode": 56,
+      "adaptiveIcon": {
+        "backgroundColor": "#17324D"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "برای پیوست تصویر به گزارش پیشرفت، دسترسی به تصاویر لازم است.",
+          "cameraPermission": "برای ثبت مستندات اقدامات، دسترسی به دوربین لازم است."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ],
+      "expo-secure-store",
+      "expo-print",
+      "expo-notifications",
+      "expo-local-authentication"
+    ],
+    "owner": "ashna110",
+    "extra": {
+      "eas": {
+        "projectId": "9ab21208-0d2d-4992-9295-8bce88971761"
+      }
+    }
+  }
+}
